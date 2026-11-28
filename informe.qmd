@@ -1,0 +1,87 @@
+---
+title: "Informe de seguiment d'usuaris de PrEP"
+subtitle: "Primer semestre 2026"
+author:
+  - name: "Equip de Recerca"
+    affiliations:
+      - name: "BCN Checkpoint · Projecte dels NOMS-Hispanosida"
+date: today
+date-format: "D MMMM YYYY"
+abstract: |
+  Breu resum de l'informe: objectiu, metodologia, resultats principals i
+  conclusions en 4–6 línies.
+format:
+  bcncheckpoint-html: default     # informe web (HTML autocontingut)
+  bcncheckpoint-typst: default    # informe PDF
+  bcncheckpoint-docx: default     # informe Word
+---
+
+# Introducció
+
+Text introductori. Els enllaços es mostren en [blau corporatiu](https://www.bcncheckpoint.com).
+
+::: {.content-hidden when-format="typst"}
+::: {.bcn-kpis}
+::: {.bcn-kpi}
+[1.248]{.bcn-xifra}
+[usuaris actius]{.bcn-etiqueta}
+:::
+::: {.bcn-kpi}
+[87%]{.bcn-xifra}
+[retenció a 6 mesos]{.bcn-etiqueta}
+:::
+::: {.bcn-kpi}
+[92%]{.bcn-xifra}
+[adherència]{.bcn-etiqueta}
+:::
+::: {.bcn-kpi}
+[181]{.bcn-xifra}
+[diagnòstics d'ITS]{.bcn-etiqueta}
+:::
+:::
+:::
+
+::: {.content-visible when-format="typst"}
+```{=typst}
+#grid(columns: (1fr,) * 4, gutter: 8pt,
+  bcn-kpi("1.248", "usuaris actius"),
+  bcn-kpi("87%", "retenció a 6 mesos", color: bcn-blau-menu),
+  bcn-kpi("92%", "adherència", color: bcn-blau-cel),
+  bcn-kpi("181", "diagnòstics d'ITS", color: bcn-blau-enllac))
+```
+:::
+
+# Metodologia
+
+## Població d'estudi
+
+Descripció de la cohort i criteris d'inclusió.
+
+## Anàlisi estadística
+
+Descripció dels mètodes.
+
+# Resultats
+
+## Característiques basals
+
+| Variable              | n     | %     |
+|-----------------------|------:|------:|
+| Edat < 30 anys        |   412 | 33,0% |
+| Edat 30–44 anys       |   601 | 48,2% |
+| Edat ≥ 45 anys        |   235 | 18,8% |
+
+: Característiques dels usuaris (dades fictícies) {#tbl-basals}
+
+Com es veu a la @tbl-basals, ...
+
+::: {.callout-note}
+## Nota
+Els callouts de Quarto també segueixen la paleta corporativa.
+:::
+
+# Conclusions
+
+::: {.bcn-caixa}
+**Conclusió principal.** Resum en una o dues frases.
+:::

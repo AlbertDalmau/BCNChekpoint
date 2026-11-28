@@ -1,0 +1,76 @@
+---
+title: "Seguiment d'usuaris de PrEP"
+subtitle: "Resultats del primer semestre 2026"
+author: "Equip de Recerca · BCN Checkpoint"
+date: today
+date-format: "D MMMM YYYY"
+format: bcncheckpoint-revealjs
+---
+
+## Objectius
+
+- Descriure el perfil dels usuaris en seguiment de PrEP
+- Analitzar l'adherència i la retenció a 6 i 12 mesos
+- Identificar diagnòstics d'ITS durant el seguiment
+
+::: {.bcn-caixa}
+**Missatge clau:** una frase que resumeixi la diapositiva.
+:::
+
+## Resultats {.bcn-seccio background-color="#0533CD"}
+
+Perfil i retenció dels usuaris
+
+## Xifres clau
+
+:::: {.columns}
+::: {.column width="33%"}
+[1.248]{.bcn-xifra}
+[usuaris actius]{.bcn-etiqueta}
+:::
+::: {.column width="33%"}
+[87%]{.bcn-xifra}
+[retenció a 6 mesos]{.bcn-etiqueta}
+:::
+::: {.column width="33%"}
+[92%]{.bcn-xifra}
+[adherència autodeclarada]{.bcn-etiqueta}
+:::
+::::
+
+[Dades fictícies d'exemple]{.bcn-font}
+
+## Taula de resultats
+
+| Indicador           | 2025  | 2026  | Variació |
+|---------------------|------:|------:|---------:|
+| Usuaris nous        |   412 |   468 |   +13,6% |
+| Retenció 6 mesos    |  84%  |  87%  |   +3 pp  |
+| Diagnòstics d'ITS   |   196 |   181 |    −7,7% |
+
+## Dues columnes amb text i gràfic
+
+:::: {.columns}
+::: {.column width="45%"}
+- Punt principal
+- Segon punt
+- Tercer punt
+
+::: {.bcn-caixa-cel}
+Nota complementària en blau cel.
+:::
+:::
+::: {.column width="55%"}
+<!-- Aquí un gràfic: ```{r} o ```{python} -->
+:::
+::::
+
+## Contingut destacat {.bcn-fosc background-color="#021F80"}
+
+### Conclusió principal
+
+Diapositiva de fons fosc per a missatges importants.
+
+## Gràcies {.bcn-final background-color="#0533CD"}
+
+info@hispanosida.com · bcncheckpoint.com

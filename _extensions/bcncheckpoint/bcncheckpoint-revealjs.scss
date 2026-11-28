@@ -1,0 +1,112 @@
+/*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;600;700&family=JetBrains+Mono&display=swap");
+
+// =====================================================================
+//  BCN Checkpoint · Paleta corporativa (només blaus)
+//  Font: logo i web bcncheckpoint.com
+// =====================================================================
+$bcn-blau:        #0533CD !default;  // logo
+$bcn-blau-fosc:   #021F80 !default;  // títols, fons foscos
+$bcn-blau-menu:   #4E6ECC !default;  // barra de menú web
+$bcn-blau-cel:    #42A7D6 !default;  // bàner / pestanya activa web
+$bcn-blau-enllac: #2EA3F2 !default;  // enllaços web
+$bcn-blau-clar:   #DCE4FB !default;  // fons de caixes
+$bcn-blau-pal:    #F2F5FE !default;  // fons molt suau
+$bcn-cel-clar:    #E4F3FA !default;  // fons alternatiu
+$bcn-text:        #333333 !default;
+$bcn-gris:        #666666 !default;  // text secundari (web)
+$bcn-gris-clar:   #E7E7E8 !default;  // vores, línies
+$bcn-blanc:       #FFFFFF !default;
+
+$bcn-font-titols: "Poppins", "Open Sans", "Helvetica Neue", Arial, sans-serif !default;
+$bcn-font-text:   "Open Sans", "Helvetica Neue", Arial, sans-serif !default;
+$bcn-font-codi:   "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace !default;
+
+// --- Variables reveal.js ---
+$body-bg:                 $bcn-blanc;
+$body-color:              $bcn-text;
+$link-color:              $bcn-blau;
+$selection-bg:            $bcn-blau-clar;
+$presentation-font-size-root: 34px;
+$font-family-sans-serif:  $bcn-font-text;
+$font-family-monospace:   $bcn-font-codi;
+$presentation-heading-font: $bcn-font-titols;
+$presentation-heading-color: $bcn-blau;
+$presentation-heading-font-weight: 700;
+$presentation-heading-text-transform: none;
+$presentation-h1-font-size: 2.3em;
+$presentation-h2-font-size: 1.55em;
+$presentation-h3-font-size: 1.15em;
+$code-color:              $bcn-blau-fosc;
+$code-bg:                 $bcn-blau-pal;
+$code-block-bg:           $bcn-blau-pal;
+$code-block-border-color: $bcn-blau-clar;
+$callout-color-note:      $bcn-blau;
+$callout-color-tip:       $bcn-blau-cel;
+$callout-color-important: $bcn-blau-fosc;
+$callout-color-warning:   $bcn-blau-menu;
+$callout-color-caution:   $bcn-blau-enllac;
+
+/*-- scss:rules --*/
+
+// Barra superior de títol a cada diapositiva (com la barra de la web)
+.reveal .slides section:not(.bcn-titol):not(.bcn-seccio):not(.bcn-fosc):not(.bcn-final) > h2 {
+  padding-bottom: .25em;
+  margin-bottom: .6em;
+  border-bottom: 6px solid $bcn-blau-menu;
+  box-shadow: 0 6px 0 0 $bcn-blau-cel;   // doble franja: menú + bàner
+}
+.reveal h1, .reveal h2, .reveal h3 { letter-spacing: -.01em; line-height: 1.15; }
+.reveal h3 { color: $bcn-blau-fosc; }
+.reveal strong { color: $bcn-blau-fosc; }
+.reveal a { color: $bcn-blau-enllac; text-decoration: none; border-bottom: 2px solid rgba($bcn-blau-enllac,.3); }
+.reveal ul li::marker { color: $bcn-blau; }
+.reveal ol li::marker { color: $bcn-blau; font-weight: 700; }
+
+// Peu i numeració
+.reveal .footer { color: $bcn-gris; font-size: .45em; }
+.reveal .slide-number { color: $bcn-blau !important; background: transparent !important; font-family: $bcn-font-titols; font-size: .55em !important; }
+.reveal .slide-logo { max-height: 1.6em !important; bottom: .5em !important; right: 1.4em !important; }
+.reveal .progress span { background: $bcn-blau; }
+
+// ---- Diapositiva de títol ----
+.reveal .slides section.bcn-titol {
+  color: $bcn-blanc;
+  text-align: left !important;
+  h1.title { color: $bcn-blanc; font-size: 2.4em; margin-top: .8em !important; max-width: 85%; text-align: left !important; }
+  p, .subtitle { text-align: left !important; }
+  .subtitle { color: $bcn-blau-clar; font-family: $bcn-font-titols; font-weight: 500; font-size: 1.15em; margin-bottom: 1.8em; }
+  .bcn-autoria { border-left: 6px solid $bcn-blau-cel; padding-left: .8em; font-size: .8em; }
+  .bcn-autoria .author { font-weight: 700; }
+  .bcn-autoria .date, .bcn-autoria .institute { color: $bcn-blau-clar; }
+  .bcn-title-logo { display: block; height: 130px; margin: .6em 0 0 0 !important; }
+}
+.reveal.has-dark-background .slide-logo { opacity: 0; }
+.reveal.has-dark-background .footer, .reveal.has-dark-background .slide-number { color: $bcn-blau-clar !important; }
+
+// ---- Classes per a diapositives ----
+// ## Títol {.bcn-seccio}  -> separador de secció fons blau
+.reveal .slides section.bcn-seccio {
+  h2 { color: $bcn-blanc; font-size: 2.2em; margin-top: 30%; }
+  p { color: $bcn-blau-clar; font-size: 1.1em; }
+}
+// ## {.bcn-fosc} -> contingut en fons blau fosc
+.reveal .slides section.bcn-fosc { color: $bcn-blanc; h2, h3, strong { color: $bcn-blanc; } }
+// ## Gràcies {.bcn-final}
+.reveal .slides section.bcn-final { text-align: center; h2 { color: $bcn-blanc; font-size: 2.6em; margin-top: 25%; } p { color: $bcn-blau-clar; } }
+
+// Xifra destacada:  [87%]{.bcn-xifra}
+.reveal .bcn-xifra { display: block; font-family: $bcn-font-titols; font-weight: 700; font-size: 2.6em; line-height: 1; color: $bcn-blau; }
+.reveal .bcn-xifra + .bcn-etiqueta, .reveal .bcn-etiqueta { display: block; color: $bcn-gris; font-size: .7em; margin-top: .2em; }
+
+// Caixa:  ::: {.bcn-caixa} ... :::
+.reveal .bcn-caixa { background: $bcn-blau-pal; border-left: 8px solid $bcn-blau; border-radius: 6px; padding: .6em 1em; margin: .4em 0; }
+.reveal .bcn-caixa-cel { background: $bcn-cel-clar; border-left: 8px solid $bcn-blau-cel; border-radius: 6px; padding: .6em 1em; margin: .4em 0; }
+.reveal .bcn-petit { font-size: .7em; color: $bcn-gris; }
+.reveal .bcn-font { position: absolute; bottom: 1.2em; left: 0; font-size: .45em; color: $bcn-gris; }
+
+// Taules
+.reveal table { font-size: .8em; border-collapse: collapse; }
+.reveal table thead th { background: $bcn-blau; color: $bcn-blanc; border: none !important; font-family: $bcn-font-titols; font-weight: 600; }
+.reveal table tbody tr:nth-child(even) { background: $bcn-blau-pal; }
+.reveal table td, .reveal table th { padding: .35em .7em !important; border-bottom: 1px solid $bcn-gris-clar; }

@@ -1,0 +1,21 @@
+# Sortides de Quarto
+*_files/
+*.html
+*.pdf
+*.docx
+!_extensions/**/*.docx
+/.quarto/
+/logo.png
+/logo-blanc.png
+# Dades: mai al repositori
+dades/
+*.csv
+*.xlsx
+*.sav
+*.dta
+*.rds
+# Sistema / editors
+.DS_Store
+.Rproj.user/
+.Rhistory
+__pycache__/

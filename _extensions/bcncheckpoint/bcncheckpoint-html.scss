@@ -1,0 +1,112 @@
+/*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;600;700&family=JetBrains+Mono&display=swap");
+
+// =====================================================================
+//  BCN Checkpoint · Paleta corporativa (només blaus)
+//  Font: logo i web bcncheckpoint.com
+// =====================================================================
+$bcn-blau:        #0533CD !default;  // logo
+$bcn-blau-fosc:   #021F80 !default;  // títols, fons foscos
+$bcn-blau-menu:   #4E6ECC !default;  // barra de menú web
+$bcn-blau-cel:    #42A7D6 !default;  // bàner / pestanya activa web
+$bcn-blau-enllac: #2EA3F2 !default;  // enllaços web
+$bcn-blau-clar:   #DCE4FB !default;  // fons de caixes
+$bcn-blau-pal:    #F2F5FE !default;  // fons molt suau
+$bcn-cel-clar:    #E4F3FA !default;  // fons alternatiu
+$bcn-text:        #333333 !default;
+$bcn-gris:        #666666 !default;  // text secundari (web)
+$bcn-gris-clar:   #E7E7E8 !default;  // vores, línies
+$bcn-blanc:       #FFFFFF !default;
+
+$bcn-font-titols: "Poppins", "Open Sans", "Helvetica Neue", Arial, sans-serif !default;
+$bcn-font-text:   "Open Sans", "Helvetica Neue", Arial, sans-serif !default;
+$bcn-font-codi:   "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace !default;
+
+// --- Bootstrap / Quarto ---
+$primary:   $bcn-blau;
+$secondary: $bcn-gris;
+$info:      $bcn-blau-cel;
+$success:   $bcn-blau-menu;
+$warning:   $bcn-blau-enllac;
+$danger:    $bcn-blau-fosc;
+$light:     $bcn-blau-pal;
+$dark:      $bcn-blau-fosc;
+$body-color: $bcn-text;
+$body-bg:    $bcn-blanc;
+$link-color: $bcn-blau;
+$link-hover-color: $bcn-blau-enllac;
+$font-family-sans-serif: $bcn-font-text;
+$font-family-base: $bcn-font-text;
+$font-family-monospace:  $bcn-font-codi;
+$headings-font-family:   $bcn-font-titols;
+$headings-font-weight:   600;
+$headings-color:         $bcn-blau;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$toc-color: $bcn-blau;
+$toc-active-border: $bcn-blau;
+$table-border-color: $bcn-gris-clar;
+$code-color: $bcn-blau-fosc;
+$code-bg: $bcn-blau-pal;
+$callout-color-note:      $bcn-blau;
+$callout-color-tip:       $bcn-blau-cel;
+$callout-color-important: $bcn-blau-fosc;
+$callout-color-warning:   $bcn-blau-menu;
+$callout-color-caution:   $bcn-blau-enllac;
+
+/*-- scss:rules --*/
+
+// Capçalera estil web: bloc blau + doble franja (menú + bàner)
+#title-block-header.bcn-capcalera {
+  background: $bcn-blau;
+  color: $bcn-blanc;
+  border-radius: 10px 10px 0 0;
+  padding: 1.6rem 2rem 1.2rem;
+  margin-bottom: 2rem;
+  border-bottom: 8px solid $bcn-blau-menu;
+  box-shadow: 0 8px 0 0 $bcn-blau-cel;
+  .bcn-capcalera-logo img { height: 56px; margin-bottom: 1.2rem; }
+  h1.title { color: $bcn-blanc; font-weight: 700; font-size: 2.2rem; margin: 0; }
+  .subtitle { color: $bcn-blau-clar; font-family: $bcn-font-titols; font-weight: 500; margin-top: .4rem; }
+  .description { color: $bcn-blau-clar; }
+  .quarto-title-meta { margin-top: 1.2rem; color: $bcn-blanc;
+    .quarto-title-meta-heading { color: $bcn-blau-clar; text-transform: uppercase; font-size: .72rem; letter-spacing: .06em; }
+    a { color: $bcn-blanc; }
+  }
+}
+
+h1, h2 { letter-spacing: -.01em; }
+body { font-family: $bcn-font-text; }
+h1 { border-bottom: 3px solid $bcn-blau-clar; padding-bottom: .3rem; }
+h2 { border-bottom: 3px solid $bcn-blau-clar; padding-bottom: .3rem; margin-top: 2.4rem; }
+h3 { color: $bcn-blau-fosc; }
+h4, h5 { color: $bcn-blau-menu; }
+.header-section-number { color: $bcn-blau-cel; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+// Índex lateral
+#TOC .nav-link.active, #quarto-margin-sidebar .nav-link.active { font-weight: 600; }
+#toc-title { font-family: $bcn-font-titols; color: $bcn-blau; }
+
+// Taules
+table.table thead th, .table > thead > tr > th {
+  background: $bcn-blau; color: $bcn-blanc; border-bottom: none; font-family: $bcn-font-titols; font-weight: 600; font-size: .92em;
+}
+table.table tbody tr:nth-of-type(even) { background: $bcn-blau-pal; }
+.table caption, figcaption { color: $bcn-gris; }
+
+// Components propis
+.bcn-caixa { background: $bcn-blau-pal; border-left: 6px solid $bcn-blau; border-radius: 6px; padding: 1rem 1.2rem; margin: 1rem 0; }
+.bcn-caixa-cel { background: $bcn-cel-clar; border-left: 6px solid $bcn-blau-cel; border-radius: 6px; padding: 1rem 1.2rem; margin: 1rem 0; }
+.bcn-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; margin: 1.2rem 0 1.6rem; }
+.bcn-kpi { background: $bcn-blanc; border: 1px solid $bcn-gris-clar; border-top: 5px solid $bcn-blau; border-radius: 8px; padding: .9rem 1rem; }
+.bcn-kpi .bcn-xifra { display: block; font-family: $bcn-font-titols; font-weight: 700; font-size: 2rem; line-height: 1.1; color: $bcn-blau; }
+.bcn-kpi .bcn-etiqueta { display: block; color: $bcn-gris; font-size: .85rem; }
+.bcn-kpi:nth-child(2) { border-top-color: $bcn-blau-menu; }
+.bcn-kpi:nth-child(3) { border-top-color: $bcn-blau-cel; }
+.bcn-kpi:nth-child(4) { border-top-color: $bcn-blau-enllac; }
+.bcn-petit { font-size: .85em; color: $bcn-gris; }
+
+// Peu de pàgina
+.bcn-peu { margin-top: 3rem; padding-top: 1rem; border-top: 3px solid $bcn-blau; color: $bcn-gris; font-size: .85rem; }
