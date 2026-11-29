@@ -2,6 +2,12 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.4.0] – 2026-11-29
+
+### Afegit
+- Documents en diversos idiomes: `bcn-navegacio` accepta `inici-text` (a més de `resum-text`) per traduir els botons de navegació.
+- Selector d'idioma sota el menú: `.bcn-idiomes` (idioma actiu en blau, la resta com a enllaços).
+
 ## [1.3.1] – 2026-11-29
 
 ### Afegit

@@ -172,6 +172,14 @@ a.bcn-tornar {
     background: $bcn-blau-pal; border: 1px solid $bcn-blau-clar; color: $bcn-blau; border-radius: 6px; padding: .3rem .6rem;
   }
   .btn:hover { background: $bcn-blau-clar; }
+  // Selector d'idioma (CAT | ES | EN), v1.4.0
+  .bcn-idiomes {
+    display: flex; gap: .35rem; margin-bottom: .7rem; font-family: $bcn-font-titols; font-size: .78rem;
+    a, b { flex: 1; text-align: center; padding: .2rem 0; border-radius: 6px; border: 1px solid $bcn-blau-clar; text-decoration: none; }
+    a { color: $bcn-blau; background: #fff; }
+    a:hover { background: $bcn-blau-pal; }
+    b { color: #fff; background: $bcn-blau; border-color: $bcn-blau; }
+  }
 }
 // Contingut desplegable (p. ex. metodologia)
 .bcn-desplegable { border: 1px solid $bcn-blau-clar; border-left: 6px solid $bcn-blau; border-radius: 8px; padding: 1rem 1.4rem; margin: 1rem 0; background: $bcn-blanc; }
