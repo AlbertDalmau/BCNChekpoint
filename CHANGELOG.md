@@ -2,6 +2,11 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.4.1] – 2026-11-29
+
+### Afegit
+- Pictograma `psicologia` (Material Design *Psychology*) en les cinc variants: -blau, -blanc, -clar, -cercle i -cercle-clar.
+
 ## [1.4.0] – 2026-11-29
 
 ### Afegit
