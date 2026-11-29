@@ -1,0 +1,4 @@
+Icones: Material Design Icons (Google), llicència Apache 2.0.
+https://github.com/google/material-design-icons
+Generades a 256 px en tres colors: -blau (#0533CD), -blanc, -clar (#C9D6F5).
+Variants -cercle (cercle blau amb icona blanca) i -cercle-clar (cercle blau clar amb icona blava), 256 px.

@@ -2,6 +2,13 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.3.0] – 2026-11-29
+
+### Afegit
+- `assets/icones/`: pictogrames (Material Design, Apache 2.0) en blau, blanc, clar i dins de cercle, per a presentacions i dashboards.
+- `assets/bcncheckpoint-plantilla.pptx`: plantilla PowerPoint 16:9 per generar presentacions amb `officer` (R).
+- `assets/logo-petit.png`: logo reduït per a taules i Excel.
+
 ## [1.2.0] – 2026-11-29
 
 ### Afegit
