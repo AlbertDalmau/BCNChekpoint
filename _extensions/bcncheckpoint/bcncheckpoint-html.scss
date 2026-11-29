@@ -151,3 +151,37 @@ a.bcn-tornar {
   display: inline-block; font-size: .85em; font-weight: 600; color: $bcn-blau;
   background: $bcn-blau-pal; border: 1.5px solid $bcn-blau; border-radius: 20px; padding: .2rem .9rem;
 }
+
+// ── Navegació, menú lateral i taules (v1.2.0) ────────────────────────────────
+// Botons a la dreta de cada subsecció (filtre bcn-navegacio)
+.bcn-nav {
+  display: flex; justify-content: flex-end; gap: .4rem; margin: -.6rem 0 .8rem;
+  a {
+    font-size: .75rem; font-weight: 600; color: $bcn-blau; background: $bcn-blau-pal;
+    border: 1px solid $bcn-blau-clar; border-radius: 14px; padding: .1rem .7rem; text-decoration: none;
+  }
+  a:hover { background: $bcn-blau-clar; }
+}
+// Blocs sota l'índex lateral
+.bcn-sota-menu { display: none; }
+.bcn-sota-menu.bcn-sota-menu-actiu {
+  display: block; margin-top: 1.2rem; padding-top: .8rem; border-top: 2px solid $bcn-blau-clar;
+  .bcn-sota-menu-titol { font-family: $bcn-font-titols; font-size: .8rem; font-weight: 600; color: $bcn-blau; margin-bottom: .4rem; }
+  .btn, a.btn {
+    display: block; width: 100%; text-align: left; margin-bottom: .35rem; font-size: .8rem;
+    background: $bcn-blau-pal; border: 1px solid $bcn-blau-clar; color: $bcn-blau; border-radius: 6px; padding: .3rem .6rem;
+  }
+  .btn:hover { background: $bcn-blau-clar; }
+}
+// Contingut desplegable (p. ex. metodologia)
+.bcn-desplegable { border: 1px solid $bcn-blau-clar; border-left: 6px solid $bcn-blau; border-radius: 8px; padding: 1rem 1.4rem; margin: 1rem 0; background: $bcn-blanc; }
+// Capçalera i peu de taula: identificador + títol, logo, projecte i data
+.bcn-taula-cap {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  border-bottom: 3px solid $bcn-blau; padding: .3rem 0; margin-top: 1rem;
+  .bcn-taula-titol { font-family: $bcn-font-titols; font-weight: 600; color: $bcn-blau-fosc; font-size: .95rem; }
+  .bcn-taula-titol b { color: $bcn-blau; }
+  img { height: 26px; }
+}
+.bcn-taula-peu { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; font-size: .75rem; color: $bcn-gris; margin: .2rem 0 1.4rem; }
+.bcn-taula-peu a.bcn-excel { font-weight: 600; color: $bcn-blau; }

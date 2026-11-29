@@ -2,6 +2,13 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.2.0] – 2026-11-29
+
+### Afegit
+- Filtre `bcn-navegacio` (HTML): botons "Inici de secció" i "Resum anual" a cada subsecció.
+- `bcncheckpoint-html.html`: els elements `.bcn-sota-menu` es col·loquen sota l'índex lateral; els gràfics es redimensionen en obrir pestanyes o desplegables.
+- Estils `.bcn-nav`, `.bcn-sota-menu`, `.bcn-desplegable`, `.bcn-taula-cap` i `.bcn-taula-peu`.
+
 ## [1.1.0] – 2026-11-29
 
 ### Afegit

@@ -56,3 +56,31 @@ function Div(el)
     end
   end
 end
+
+-- ── HTML: botons de navegació a cada subsecció (v1.2.0) ──────────────────────
+-- S'activa amb, al YAML del document:
+--   bcn-navegacio:
+--     resum: sec-resum          # àncora del resum (obligatori)
+--     resum-text: "Resum anual" # opcional
+-- Afegeix, a la dreta de cada títol de nivell 2, dos enllaços:
+--   "Inici de secció" (títol de nivell 1 on es troba) i "Resum anual".
+function Pandoc(doc)
+  if not quarto.doc.is_format("html") then return nil end
+  local nav = doc.meta["bcn-navegacio"]
+  if nav == nil or nav.resum == nil then return nil end
+  local resum = pandoc.utils.stringify(nav.resum)
+  local text_resum = nav["resum-text"] and pandoc.utils.stringify(nav["resum-text"]) or "Resum anual"
+  local blocs, h1 = pandoc.List(), nil
+  for _, b in ipairs(doc.blocks) do
+    blocs:insert(b)
+    if b.t == "Header" and b.level == 1 then
+      h1 = b.identifier
+    elseif b.t == "Header" and b.level == 2 and h1 ~= nil and not b.classes:includes("unlisted") then
+      blocs:insert(pandoc.RawBlock("html",
+        '<div class="bcn-nav"><a href="#' .. h1 .. '">&#8679; Inici de secció</a>' ..
+        '<a href="#' .. resum .. '">&#8679; ' .. text_resum .. '</a></div>'))
+    end
+  end
+  doc.blocks = blocs
+  return doc
+end
