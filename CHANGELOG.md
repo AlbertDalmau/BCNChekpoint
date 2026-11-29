@@ -2,6 +2,11 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.0.1] – 2026-11-29
+
+### Canviat
+- Plantilles d'exemple mogudes a `plantilles/`.
+
 ## [1.0.0] – 2026-11-28
 
 ### Afegit

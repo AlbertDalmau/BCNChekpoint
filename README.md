@@ -17,8 +17,8 @@ _extensions/bcncheckpoint/   ← l'extensió (no cal tocar-la)
   fonts/                      Open Sans i Poppins (OFL) per al PDF
 estils/bcn_paleta.R           tema ggplot2 + escales de color
 estils/bcn_paleta.py          estil matplotlib
-presentacio.qmd               plantilla de presentació
-informe.qmd                   plantilla d'informe (HTML + PDF + Word)
+plantilles/presentacio.qmd    plantilla de presentació
+plantilles/informe.qmd        plantilla d'informe (HTML + PDF + Word)
 ```
 
 ## Instal·lació
@@ -39,7 +39,7 @@ Si el repositori és privat: `git clone` i copia `_extensions/` (i `estils/`) al
 
 ## Ús
 
-Al YAML del document posa:
+Copia la plantilla que necessitis de `plantilles/` a la carpeta del producte i, al YAML del document, posa:
 
 | Volem…             | `format:`                 | Renderitzar                                   |
 |--------------------|---------------------------|-----------------------------------------------|
