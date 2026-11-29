@@ -110,3 +110,44 @@ table.table tbody tr:nth-of-type(even) { background: $bcn-blau-pal; }
 
 // Peu de pàgina
 .bcn-peu { margin-top: 3rem; padding-top: 1rem; border-top: 3px solid $bcn-blau; color: $bcn-gris; font-size: .85rem; }
+
+// ── Components de dashboard (v1.1.0) ─────────────────────────────────────────
+// Imatge de capçalera de secció:  ![](imatge.jpg){.bcn-banner}
+img.bcn-banner, .bcn-banner img {
+  width: 100%; max-height: 260px; object-fit: cover; border-radius: 10px; margin: .5rem 0 1rem;
+}
+// Selector (p. ex. d'any)
+.bcn-selector {
+  display: flex; align-items: center; gap: .6rem; margin: 1rem 0 .4rem;
+  label { font-family: $bcn-font-titols; font-weight: 600; color: $bcn-blau-fosc; }
+  select {
+    font-family: $bcn-font-titols; font-weight: 600; color: $bcn-blau; background: $bcn-blau-pal;
+    border: 2px solid $bcn-blau; border-radius: 6px; padding: .2rem .8rem;
+  }
+}
+// Targetes enllaçables i targeta ampla
+a.bcn-kpi { display: block; text-decoration: none; color: inherit; transition: transform .1s, box-shadow .1s; }
+a.bcn-kpi:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 4px 12px rgba($bcn-blau, .15); }
+.bcn-kpi-inc { max-width: 560px; margin: 0 auto 1rem; text-align: center; border-top-color: $bcn-blau-fosc !important; }
+// Pestanyes de gràfics
+.bcn-grafics { margin: 1rem 0 .5rem; }
+.bcn-grafics .nav-tabs .nav-link { font-family: $bcn-font-titols; font-weight: 500; color: $bcn-blau-menu; }
+.bcn-grafics .nav-tabs .nav-link.active { color: $bcn-blau; border-top: 3px solid $bcn-blau; }
+.bcn-grafics .tab-content { border: 1px solid $bcn-gris-clar; border-top: none; padding: .5rem; }
+// Taules interactives (DT)
+table.dataTable thead th {
+  background: $bcn-blau !important; color: $bcn-blanc !important;
+  font-family: $bcn-font-titols; font-weight: 600; border-bottom: none !important;
+}
+table.dataTable tbody tr:nth-child(even) { background: $bcn-blau-pal; }
+table.dataTable caption { color: $bcn-gris; font-size: .9em; }
+.dt-buttons .dt-button {
+  background: $bcn-blau-pal !important; border: 1px solid $bcn-blau-clar !important;
+  color: $bcn-blau !important; border-radius: 6px !important; font-size: .85em;
+}
+.dt-buttons .dt-button:hover { background: $bcn-blau-clar !important; }
+// Enllaç de tornada
+a.bcn-tornar {
+  display: inline-block; font-size: .85em; font-weight: 600; color: $bcn-blau;
+  background: $bcn-blau-pal; border: 1.5px solid $bcn-blau; border-radius: 20px; padding: .2rem .9rem;
+}

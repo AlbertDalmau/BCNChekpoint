@@ -2,6 +2,11 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.1.0] – 2026-11-29
+
+### Afegit
+- Components de dashboard per a HTML: `.bcn-banner`, `.bcn-selector`, targetes enllaçables (`a.bcn-kpi`), `.bcn-kpi-inc`, pestanyes `.bcn-grafics`, estil de taules interactives DT i botons d'exportació, `.bcn-tornar`.
+
 ## [1.0.1] – 2026-11-29
 
 ### Canviat
