@@ -2,6 +2,11 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.3.1] – 2026-11-29
+
+### Afegit
+- Targetes amb pictograma: `.bcn-kpi-centre`, `.bcn-kpi-icona`, `.bcn-kpi-seccio`; títol i selector centrats (`.bcn-selector-titol`, `.bcn-selector-centre`).
+
 ## [1.3.0] – 2026-11-29
 
 ### Afegit
