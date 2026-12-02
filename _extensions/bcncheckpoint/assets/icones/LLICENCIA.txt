@@ -2,3 +2,10 @@ Icones: Material Design Icons (Google), llicència Apache 2.0.
 https://github.com/google/material-design-icons
 Generades a 256 px en tres colors: -blau (#0533CD), -blanc, -clar (#C9D6F5).
 Variants -cercle (cercle blau amb icona blanca) i -cercle-clar (cercle blau clar amb icona blava), 256 px.
+
+Des de la versió 1.5.0 també hi ha pictogrames de Material Symbols (Google,
+Rounded, emplenats), llicència Apache 2.0: https://github.com/google/material-design-icons
+  tira-rapida (timer), serologia (bloodtype), pcr (genetics), pcr-finger (glucose),
+  carrega-viral (monitoring), arn (labs), reactiu (add_circle),
+  infeccio-activa (coronavirus), taxa (percent).
+Mateixes cinc variants i colors; el cercle-clar és #DCE4FB.

@@ -2,6 +2,11 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.5.0] – 2026-12-02
+
+### Afegit
+- Pictogrames de proves i resultats (Material Symbols Rounded, Apache 2.0) en les cinc variants (-blau, -blanc, -clar, -cercle, -cercle-clar): `tira-rapida`, `serologia`, `pcr`, `pcr-finger`, `carrega-viral`, `arn`, `reactiu`, `infeccio-activa` i `taxa`. Els fa servir el quadre de comandament de VHC.
+
 ## [1.4.1] – 2026-11-29
 
 ### Afegit
