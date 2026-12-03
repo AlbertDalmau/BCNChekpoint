@@ -2,6 +2,12 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.6.0] – 2026-12-03
+
+### Afegit
+- **Figures identificables** (`bcnFigura()` a `bcncheckpoint-html.html`): els gràfics plotly creats amb `figura()` porten a dalt «Figura N. Títol (vista)» i la versió triada; el títol i el nom del PNG de la càmera canvien sols amb els botons i les pestanyes.
+- L'opció triada dels botons i desplegables de plotly i la pestanya activa dels gràfics surten en blau fort amb lletra blanca (també en una captura de pantalla).
+
 ## [1.5.0] – 2026-12-02
 
 ### Afegit

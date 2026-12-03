@@ -132,7 +132,16 @@ a.bcn-kpi:hover { text-decoration: none; transform: translateY(-2px); box-shadow
 // Pestanyes de gràfics
 .bcn-grafics { margin: 1rem 0 .5rem; }
 .bcn-grafics .nav-tabs .nav-link { font-family: $bcn-font-titols; font-weight: 500; color: $bcn-blau-menu; }
-.bcn-grafics .nav-tabs .nav-link.active { color: $bcn-blau; border-top: 3px solid $bcn-blau; }
+.bcn-grafics .nav-tabs .nav-link.active { color: $bcn-blanc; background: $bcn-blau; border-color: $bcn-blau; border-top: 3px solid $bcn-blau-fosc; }
+// Botons dels gràfics plotly (v1.6.0): l'opció activa en blau fort i lletra blanca,
+// perquè es distingeixi també en una captura de pantalla. Plotly pinta el botó
+// actiu (i el que té el ratolí a sobre) amb #F4FAFF; la capçalera d'un
+// desplegable sempre mostra l'opció triada.
+.js-plotly-plot .updatemenu-item-rect[style*="fill: rgb(244, 250, 255)"],
+.js-plotly-plot .updatemenu-header .updatemenu-item-rect { fill: $bcn-blau !important; stroke: $bcn-blau !important; }
+.js-plotly-plot .updatemenu-item-rect[style*="fill: rgb(244, 250, 255)"] ~ .updatemenu-item-text,
+.js-plotly-plot .updatemenu-header .updatemenu-item-text,
+.js-plotly-plot .updatemenu-header-arrow { fill: $bcn-blanc !important; font-weight: 600; }
 .bcn-grafics .tab-content { border: 1px solid $bcn-gris-clar; border-top: none; padding: .5rem; }
 // Taules interactives (DT)
 table.dataTable thead th {
