@@ -9,3 +9,7 @@ Rounded, emplenats), llicència Apache 2.0: https://github.com/google/material-d
   carrega-viral (monitoring), arn (labs), reactiu (add_circle),
   infeccio-activa (coronavirus), taxa (percent).
 Mateixes cinc variants i colors; el cercle-clar és #DCE4FB.
+
+Des de la versió 1.6.1, també de Material Symbols (Rounded, emplenats, Apache 2.0):
+  mon (public), feina (work), revelacio (record_voice_over),
+  substancies (medication), flux (filter_alt), hospital (local_hospital).

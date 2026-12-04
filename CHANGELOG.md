@@ -2,6 +2,15 @@
 
 Totes les millores de l'extensió `bcncheckpoint`. Format: [versió] – data.
 
+## [1.6.1] – 2026-12-04
+
+### Afegit
+- Pictogrames `mon` (public), `feina` (work), `revelacio` (record_voice_over), `substancies` (medication), `flux` (filter_alt) i `hospital` (local_hospital), Material Symbols Rounded (Apache 2.0), en les cinc variants. Els fa servir l'estudi BCN Checkpoint+.
+
+### Canviat
+- `bcnFigura()` també reconeix els selectors amb `method: "update"` (canvien la versió i l'ordre de les categories alhora).
+- El títol «Figura N. Títol» s'alinea al marge esquerre del gràfic (`xref: container`) i no a l'àrea de dibuix: amb etiquetes llargues a l'eix ja no se superposa a la barra d'eines.
+
 ## [1.6.0] – 2026-12-03
 
 ### Afegit
